@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "_comment": "PropertyTax(아파트 공시가격 조회) 공시가격 화면의 실거래 카드 노출 스위치(Android 1.4.4~, TradeCardConfig). enabled:false 면 카드를 숨긴다(킬스위치). 파일을 지우면 숨겨지지 않는다 - 이미 받은 앱은 마지막 값을 계속 쓰므로 끌 때는 반드시 false 로 바꾼다. 앱은 실행할 때 1회 받는다.",
+  "tradeCard": {
+    "enabled": true
+  }
+}
